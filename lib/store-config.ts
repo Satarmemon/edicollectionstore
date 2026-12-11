@@ -1,14 +1,15 @@
 // Modified for the independent student store template.
 // Public information only. Never put passwords or private keys here.
 export const storeConfig = {
-  name: "Ecommerce Store",
+  name: "edicollection",
   email: "hello@example.com",
-  phone: "s01932830198 (demo only)",
-  // Replace with your own international number, digits only, before using WhatsApp.
-  whatsapp: "00000000000",
-  paymentNumber: "s01932830198 (demo only - do not send money)",
-  paymentTitle: "Your Store Owner",
-  facebook: "https://example.com/your-facebook",
+  phone: "0312 3036265",
+  // WhatsApp requires the international country code without the leading zero or + sign.
+  whatsapp: "923123036265",
+  paymentNumber: "03123036265",
+  paymentTitle: "Abdul Sattar",
+  facebook: "https://www.facebook.com/share/1DWEDCbpNL/",
   instagram: "https://example.com/your-instagram",
   tiktok: "https://example.com/your-tiktok",
 };
+

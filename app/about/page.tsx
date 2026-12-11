@@ -2,14 +2,13 @@
 "use client";
 
 import Link from "next/link";
-import Image from "next/image";
 import { motion, type Variants } from "framer-motion";
 import {
   FaSearch,
   FaTruck,
-  FaCode,
   FaHandshake,
   FaUserFriends,
+  FaTshirt,
 } from "react-icons/fa";
 import { HiSparkles } from "react-icons/hi2";
 
@@ -74,17 +73,16 @@ export default function AboutPage() {
               variants={cardVariant}
               className="mb-3 text-3xl font-extrabold tracking-tight text-slate-900"
             >
-              About <span className="text-slate-900">Ecommerce Store</span>
+              About <span className="text-slate-900">edicollection</span>
             </motion.h1>
 
             <motion.p
               variants={cardVariant}
               className="max-w-2xl text-sm text-slate-600 sm:text-base"
             >
-              Ecommerce Store is a Pakistan-based brand focused on stylish, practical
-              bags for everyday life — office, university, travel, and daily
-              carry. We keep it simple: clean designs, trusted delivery, and
-              clear support.
+              edicollection is a Pakistan-based men’s clothing store for easy, confident
+              everyday style. Explore comfortable essentials and versatile pieces for
+              work, weekends, and going out, with clear support and delivery across Pakistan.
             </motion.p>
 
             <div className="mt-6 grid gap-6 md:grid-cols-3 lg:grid-cols-1">
@@ -92,20 +90,20 @@ export default function AboutPage() {
                 {
                   icon: <FaSearch className="h-4 w-4 text-emerald-700" />,
                   label: "Selection",
-                  title: "Bags chosen with purpose",
-                  body: "We don’t dump random inventory. We list bags people actually use — backpacks, handbags, crossbody, travel and daily-carry styles.",
+                  title: "Men’s styles for everyday",
+                  body: "Discover clothing essentials and versatile looks selected for comfort, fit, and everyday wear.",
                 },
                 {
                   icon: <FaTruck className="h-4 w-4 text-emerald-700" />,
                   label: "Delivery",
-                  title: "Packed & shipped with care",
-                  body: "We pack your bag properly and dispatch through courier with updates. We keep communication clear so you’re never confused.",
+                  title: "Delivery across Pakistan",
+                  body: "Your clothing order is packed with care and sent by courier. We keep delivery updates and support clear.",
                 },
                 {
-                  icon: <FaCode className="h-4 w-4 text-emerald-700" />,
-                  label: "Platform",
-                  title: "Built with modern tools",
-                  body: "Our store is built with Next.js, Prisma, PostgreSQL, and Supabase — to manage products, orders, and images reliably.",
+                  icon: <FaTshirt className="h-4 w-4 text-emerald-700" />,
+                  label: "Our promise",
+                  title: "A simple way to shop",
+                  body: "Browse styles, choose your size, and place your order with straightforward checkout and helpful support.",
                 },
               ].map((card) => (
                 <motion.div
@@ -178,22 +176,17 @@ export default function AboutPage() {
                     className="absolute left-2 top-2 w-[76%] rounded-3xl border border-slate-200/70 bg-white/70 p-3 shadow-xl backdrop-blur"
                   >
                     <div className="relative aspect-square w-full overflow-hidden rounded-2xl bg-gradient-to-br from-white to-slate-50">
-                      <Image
-                        src="/bag-wom-aboutPage-removebg-preview.png"
-                        alt="Ecommerce Store bag showcase"
-                        fill
-                        priority
-                        sizes="(max-width: 1024px) 90vw, 40vw"
-                        className="object-contain p-2 drop-shadow-[0_18px_18px_rgba(0,0,0,0.18)]"
-                      />
+                      <div className="flex h-full items-center justify-center bg-gradient-to-br from-slate-100 to-white text-slate-800">
+                        <FaTshirt aria-hidden className="h-40 w-40 drop-shadow-xl" />
+                      </div>
                     </div>
 
                     <div className="mt-3 flex items-center justify-between gap-2">
                       <span className="rounded-full bg-emerald-50 px-3 py-1 text-[11px] font-semibold text-emerald-700">
-                        Premium daily-carry
+                        Men’s everyday wear
                       </span>
                       <span className="text-[11px] font-medium text-slate-600">
-                        Ecommerce Store
+                        edicollection
                       </span>
                     </div>
                   </motion.div>
@@ -217,19 +210,14 @@ export default function AboutPage() {
                     className="absolute bottom-1 right-2 w-[52%] rounded-3xl border border-slate-200/70 bg-white/70 p-3 shadow-2xl backdrop-blur"
                   >
                     <div className="relative aspect-square w-full overflow-hidden rounded-2xl bg-gradient-to-br from-white to-slate-50">
-                      <Image
-                        src="/bag-wom2-aboutPage-removebg-preview.png"
-                        alt="Ecommerce Store bag showcase 2"
-                        fill
-                        priority
-                        sizes="(max-width: 1024px) 70vw, 30vw"
-                        className="object-contain p-2 drop-shadow-[0_18px_18px_rgba(0,0,0,0.18)]"
-                      />
+                      <div className="flex h-full items-center justify-center bg-gradient-to-br from-emerald-50 to-white text-emerald-800">
+                        <FaTshirt aria-hidden className="h-28 w-28 drop-shadow-xl" />
+                      </div>
                     </div>
 
                     <div className="mt-3 flex items-center justify-between gap-2">
                       <span className="rounded-full bg-slate-100 px-3 py-1 text-[11px] font-semibold text-slate-700">
-                        Clean design
+                        Easy-to-style pieces
                       </span>
                       <span className="text-[11px] font-medium text-slate-600">
                         Pakistan-based
@@ -249,10 +237,10 @@ export default function AboutPage() {
                 {/* bottom caption */}
                 <div className="mt-5 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600">
                   <span className="rounded-full bg-white/70 px-3 py-1 font-semibold text-slate-800 ring-1 ring-slate-200/70">
-                    Transparent images? No problem ✅
+                    Clothing for everyday life
                   </span>
                   <span className="rounded-full bg-emerald-50 px-3 py-1 font-semibold text-emerald-700 ring-1 ring-emerald-200/70">
-                    Smooth motion + premium look
+                    Shop men’s styles
                   </span>
                 </div>
               </div>
@@ -280,7 +268,7 @@ export default function AboutPage() {
             variants={cardVariant}
             className="text-xl font-extrabold tracking-tight text-slate-900"
           >
-            What you can expect from Ecommerce Store
+            What you can expect from edicollection
           </motion.h2>
 
           <div className="mt-3 grid gap-4 text-sm text-slate-700 md:grid-cols-2">
@@ -292,7 +280,7 @@ export default function AboutPage() {
                 </h3>
               </div>
               <ul className="list-disc space-y-1 pl-5 text-xs sm:text-sm text-slate-600">
-                <li>Clear bag photos and simple descriptions.</li>
+                <li>Clear clothing photos and straightforward product details.</li>
                 <li>Cash on Delivery and EasyPaisa options.</li>
                 <li>We confirm address & phone to avoid delivery issues.</li>
               </ul>
@@ -317,9 +305,9 @@ export default function AboutPage() {
             variants={cardVariant}
             className="pt-2 text-sm text-slate-600"
           >
-            We’re building Ecommerce Store with a simple goal: when you buy a bag from us,
-            you should feel confident using it daily — and comfortable ordering
-            again.
+            edicollection makes it easier to find men’s clothing that feels comfortable
+            and fits your everyday style. We want every order to be simple, from browsing
+            to delivery.
           </motion.p>
 
           <motion.div variants={cardVariant} className="pt-3">
@@ -328,7 +316,7 @@ export default function AboutPage() {
               className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-slate-900 to-slate-700 px-6 py-2.5 text-sm font-semibold text-white shadow-sm transition-all hover:from-slate-800 hover:to-slate-600 hover:shadow-md active:scale-[0.98]"
             >
               <HiSparkles className="h-4 w-4" />
-              <span>Browse bags</span>
+              <span>Browse men’s clothing</span>
             </Link>
           </motion.div>
         </div>
@@ -336,3 +324,4 @@ export default function AboutPage() {
     </main>
   );
 }
+

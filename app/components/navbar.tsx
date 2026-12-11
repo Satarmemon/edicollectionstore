@@ -186,7 +186,7 @@ export function Navbar() {
           <div className="relative h-9 w-9 shrink-0 sm:h-11 sm:w-11">
             <Image
               src="/store-logo.svg"
-              alt="Ecommerce Store logo"
+              alt="edicollection logo"
               fill
               className="object-contain transition-transform duration-300 group-hover:scale-105"
               priority
@@ -194,7 +194,7 @@ export function Navbar() {
           </div>
           <div className="min-w-0 leading-tight">
             <p className="text-sm sm:text-lg font-extrabold tracking-tight">
-              Ecommerce <span className="text-slate-500">Store</span>
+              edicollection
             </p>
             <p className="store-tagline hidden text-xs text-slate-500 md:block">
               Premium essentials • simple shopping
@@ -350,7 +350,7 @@ export function Navbar() {
                   <FiUser className="h-3 w-3" /> {user?.name ?? "Account"}
                 </span>
               ) : (
-                "Welcome to Ecommerce Store"
+                "Welcome to edicollection"
               )}
             </p>
           </div>
@@ -370,3 +370,4 @@ function CartBadge({ count }: { count: number }) {
       </span>
     );
 }
+

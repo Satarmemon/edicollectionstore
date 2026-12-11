@@ -34,7 +34,7 @@ export function Footer() {
           {/* Brand */}
           <div className="space-y-3">
             <p className="text-lg font-extrabold tracking-tight text-slate-900">
-              Ecommerce <span className="text-slate-500">Store</span>
+              edicollection
             </p>
             <p className="max-w-sm text-sm leading-relaxed text-slate-600">
               Premium essentials with simple shopping — trusted orders, clear communication,
@@ -165,7 +165,7 @@ export function Footer() {
       {/* Bottom bar */}
       <div className="border-t border-slate-200/70 bg-white/50">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-4 text-xs text-slate-500 text-center sm:flex-row sm:px-6 sm:text-left lg:px-8">
-          <p>© {new Date().getFullYear()} Ecommerce Store. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} edicollection. All rights reserved.</p>
           <p className="text-center">
             Built by{" "}
             <a
@@ -183,3 +183,4 @@ export function Footer() {
     </footer>
   );
 }
+

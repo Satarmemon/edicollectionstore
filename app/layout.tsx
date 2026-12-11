@@ -9,14 +9,14 @@ export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: {
-    default: "Ecommerce Store",
-    template: "%s • Ecommerce Store",
+    default: "edicollection",
+    template: "%s • edicollection",
   },
-  description: "Ecommerce Store — premium essentials, simple shopping.",
-  applicationName: "Ecommerce Store",
+  description: "edicollection — premium essentials, simple shopping.",
+  applicationName: "edicollection",
   keywords: [
-    "Ecommerce Store",
-    "Ecommerce Store",
+    "edicollection",
+    "edicollection",
     "Bags",
     "Backpacks",
     "Wallets",
@@ -31,23 +31,23 @@ export const metadata: Metadata = {
     apple: "/apple-touch-icon.png", // optional (add in /public if you want)
   },
   openGraph: {
-    title: "Ecommerce Store",
-    description: "Ecommerce Store — premium essentials, simple shopping.",
+    title: "edicollection",
+    description: "edicollection — premium essentials, simple shopping.",
     type: "website",
-    siteName: "Ecommerce Store",
+    siteName: "edicollection",
     images: [
       {
         url: "/og.png", // optional (add in /public if you want)
         width: 1200,
         height: 630,
-        alt: "Ecommerce Store",
+        alt: "edicollection",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ecommerce Store",
-    description: "Ecommerce Store — premium essentials, simple shopping.",
+    title: "edicollection",
+    description: "edicollection — premium essentials, simple shopping.",
     images: ["/og.png"], // optional
   },
 };
@@ -85,3 +85,4 @@ export default function RootLayout({
     </html>
   );
 }
+
